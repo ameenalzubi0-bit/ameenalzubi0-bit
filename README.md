@@ -1,8 +1,5 @@
-<h1 align="center">Hi, I'm Amin Al-Zu'bi 👋</h1>
-
 <p align="center">
-  Applied physicist from Amman, Jordan. I build free, offline Windows tools for
-  <b>powder X-ray diffraction</b> and <b>thin-film optics</b>, so that researchers get numbers they can defend.
+  <img src="assets/header.png" alt="Amin Al-Zu'bi, applied physicist at IKNEON Labs. Free desktop tools for powder X-ray diffraction and thin-film optics.">
 </p>
 
 <p align="center">
