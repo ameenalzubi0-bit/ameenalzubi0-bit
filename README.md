@@ -32,7 +32,7 @@
       <p><b>PUMA Analyzer</b>: thin-film thickness and optical constants (n, k) from transmission spectra. Swanepoel envelope analysis, multi-start global fitting, dispersion models, band gap (Tauc), Urbach energy, and Monte Carlo / bootstrap / Bayesian uncertainty.</p>
       <p>
         <a href="https://github.com/ameenalzubi0-bit/puma-analyzer-releases/releases/latest"><img src="https://img.shields.io/github/v/release/ameenalzubi0-bit/puma-analyzer-releases?label=release&color=2f6f5e&style=flat-square" alt="release"></a>
-        <a href="https://doi.org/10.5281/zenodo.22754425"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22754425-2f6f5e?style=flat-square" alt="DOI"></a>
+        <a href="https://doi.org/10.5281/zenodo.22754425"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.22754425.svg" alt="DOI"></a>
       </p>
       <p><a href="https://github.com/ameenalzubi0-bit/puma-analyzer-releases"><b>Repository</b></a> · <a href="https://ameenalzubi0-bit.github.io/ikneon-labs/en/puma/"><b>Website</b></a> · <a href="https://ameenalzubi0-bit.github.io/ikneon-labs/en/puma/methods/"><b>Methods</b></a></p>
     </td>
