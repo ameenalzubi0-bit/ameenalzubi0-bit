@@ -1,0 +1,28 @@
+name: Latest releases
+
+on:
+  schedule:
+    - cron: "30 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: gautamkrishnar/blog-post-workflow@1.9.8
+        with:
+          feed_list: "https://github.com/ameenalzubi0-bit/PhaseLens-releases/releases.atom,https://github.com/ameenalzubi0-bit/puma-analyzer-releases/releases.atom"
+          comment_tag_name: RELEASES
+          max_post_count: 4
+          template: "- **[$title]($url)** · $date $newline"
+          date_format: "UTC:d mmm yyyy"
+          item_exec: "if (/archive/i.test(post.title)) post = null"
+          accept_header: "application/atom+xml"
+          commit_message: "Update latest releases"
+          committer_username: github-actions
+          committer_email: github-actions@github.com
+          enable_keepalive: false
