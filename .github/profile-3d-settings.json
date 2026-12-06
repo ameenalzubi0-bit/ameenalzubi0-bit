@@ -1,0 +1,24 @@
+[
+  {
+    "type": "normal",
+    "fileName": "profile-ikneon-light.svg",
+    "backgroundColor": "#FCF6E9",
+    "foregroundColor": "#093E3E",
+    "strongColor": "#BE5935",
+    "weakColor": "#6B7F7A",
+    "radarColor": "#BE5935",
+    "growingAnimation": true,
+    "contribColors": ["#ECE4D2", "#A9C9BF", "#5F9C8D", "#2F6F5E", "#093E3E"]
+  },
+  {
+    "type": "normal",
+    "fileName": "profile-ikneon-dark.svg",
+    "backgroundColor": "#0D1117",
+    "foregroundColor": "#E6EDF3",
+    "strongColor": "#E0895F",
+    "weakColor": "#8B949E",
+    "radarColor": "#E0895F",
+    "growingAnimation": true,
+    "contribColors": ["#161B22", "#0E4A42", "#1F6F5E", "#3F9C83", "#7FD1B9"]
+  }
+]
