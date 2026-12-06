@@ -6,10 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="https://ameenalzubi0-bit.github.io/ikneon-labs/"><img src="https://img.shields.io/badge/IKNEON%20Labs-website-2f6f5e?style=flat-square" alt="IKNEON Labs"></a>
-  <a href="https://www.linkedin.com/in/amiinalzubi/"><img src="https://img.shields.io/badge/LinkedIn-amiinalzubi-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://orcid.org/0009-0004-3069-9622"><img src="https://img.shields.io/badge/ORCID-0009--0004--3069--9622-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"></a>
-  <a href="mailto:Amiinalzubii@gmail.com"><img src="https://img.shields.io/badge/Email-contact-555555?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://ameenalzubi0-bit.github.io/ikneon-labs/"><img src="https://img.shields.io/badge/IKNEON%20Labs-website-BE5935?style=flat-square&labelColor=093E3E&color=BE5935" alt="IKNEON Labs"></a>
+  <a href="https://www.linkedin.com/in/amiinalzubi/"><img src="https://img.shields.io/badge/LinkedIn-amiinalzubi-BE5935?style=flat-square&labelColor=093E3E&color=BE5935&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://orcid.org/0009-0004-3069-9622"><img src="https://img.shields.io/badge/ORCID-0009--0004--3069--9622-BE5935?style=flat-square&labelColor=093E3E&color=BE5935&logo=orcid&logoColor=white" alt="ORCID"></a>
+  <a href="mailto:Amiinalzubii@gmail.com"><img src="https://img.shields.io/badge/Email-contact-BE5935?style=flat-square&labelColor=093E3E&color=BE5935&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
@@ -76,14 +76,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-ikneon-dark.svg?v=2">
-    <img src="profile-3d-contrib/profile-ikneon-light.svg?v=2" alt="3D contribution calendar">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ameenalzubi0-bit&background=0D1117&border=30363D&stroke=30363D&ring=E0895F&fire=E0895F&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=E0895F&sideLabels=E6EDF3&dates=8B949E">
-    <img src="https://streak-stats.demolab.com/?user=ameenalzubi0-bit&background=FCF6E9&border=E5DCCB&stroke=E5DCCB&ring=BE5935&fire=BE5935&currStreakNum=093E3E&sideNums=093E3E&currStreakLabel=BE5935&sideLabels=093E3E&dates=6B7F7A" alt="Contribution streak">
+    <img src="profile-3d-contrib/profile-ikneon-light.svg?v=2" width="80%" alt="3D contribution calendar">
   </picture>
 </p>
 
