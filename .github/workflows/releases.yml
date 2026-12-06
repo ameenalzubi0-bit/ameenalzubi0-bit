@@ -18,7 +18,7 @@ jobs:
           feed_list: "https://github.com/ameenalzubi0-bit/PhaseLens-releases/releases.atom,https://github.com/ameenalzubi0-bit/puma-analyzer-releases/releases.atom"
           comment_tag_name: RELEASES
           max_post_count: 4
-          template: "- **[$title]($url)** · $date $newline"
+          template: "$newline- **[$title]($url)** · $date"
           date_format: "UTC:d mmm yyyy"
           item_exec: "if (/archive/i.test(post.title)) post = null"
           accept_header: "application/atom+xml"
@@ -26,3 +26,4 @@ jobs:
           committer_username: github-actions
           committer_email: github-actions@github.com
           enable_keepalive: false
+
