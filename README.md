@@ -67,8 +67,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-ikneon-dark.svg">
-    <img src="profile-3d-contrib/profile-ikneon-light.svg" alt="3D contribution calendar">
+    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-ikneon-dark.svg?v=2">
+    <img src="profile-3d-contrib/profile-ikneon-light.svg?v=2" alt="3D contribution calendar">
   </picture>
 </p>
 
