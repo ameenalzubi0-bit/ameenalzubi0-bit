@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Amin Al-Zu'bi 👋</h1>
 
 <p align="center">
-  Materials scientist from Amman, Jordan. I build free, offline Windows tools for
+  Applied physicist from Amman, Jordan. I build free, offline Windows tools for
   <b>powder X-ray diffraction</b> and <b>thin-film optics</b>, so that researchers get numbers they can defend.
 </p>
 
@@ -54,16 +54,54 @@
 
 ## 🛠️ Tools I work with
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C#](https://img.shields.io/badge/C%23%20%2F%20WPF-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Qt](https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=py,c,cs,dotnet,qt,astro,git,githubactions,vscode" alt="Python, C, C#, .NET, Qt, Astro, Git, GitHub Actions, VS Code">
+</p>
+
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white)
+![WPF](https://img.shields.io/badge/C%23%20%2F%20WPF-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+
+## 📈 Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-ikneon-dark.svg">
+    <img src="profile-3d-contrib/profile-ikneon-light.svg" alt="3D contribution calendar">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ameenalzubi0-bit&background=0D1117&border=30363D&stroke=30363D&ring=E0895F&fire=E0895F&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=E0895F&sideLabels=E6EDF3&dates=8B949E">
+    <img src="https://streak-stats.demolab.com/?user=ameenalzubi0-bit&background=FCF6E9&border=E5DCCB&stroke=E5DCCB&ring=BE5935&fire=BE5935&currStreakNum=093E3E&sideNums=093E3E&currStreakLabel=BE5935&sideLabels=093E3E&dates=6B7F7A" alt="Contribution streak">
+  </picture>
+</p>
 
 ## 📫 Get in touch
 
 Questions, bug reports, collaboration or activation codes: open an issue on the relevant repository, or reach me on [LinkedIn](https://www.linkedin.com/in/amiinalzubi/) or by [email](mailto:Amiinalzubii@gmail.com).
 
 If you use PhaseLens or PUMA Analyzer in a publication, please cite them with their Zenodo DOI.
+
+<details>
+<summary><b>BibTeX</b></summary>
+
+```bibtex
+@software{alzubi_phaselens,
+  author = {Al-Zu'bi, Amin},
+  title  = {PhaseLens},
+  doi    = {10.5281/zenodo.24478793},
+  url    = {https://github.com/ameenalzubi0-bit/PhaseLens-releases}
+}
+
+@software{alzubi_puma,
+  author = {Al-Zu'bi, Amin},
+  title  = {PUMA Analyzer},
+  doi    = {10.5281/zenodo.22754425},
+  url    = {https://github.com/ameenalzubi0-bit/puma-analyzer-releases}
+}
+```
+
+</details>
