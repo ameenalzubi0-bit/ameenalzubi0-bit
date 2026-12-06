@@ -45,6 +45,11 @@
 
 **In development:** [NeuroStim Lab](https://ameenalzubi0-bit.github.io/ikneon-labs/en/neurostim/), a desktop platform for computational research on neuronal membrane dynamics under electrical and magnetic stimulation.
 
+## 🚀 Latest releases
+
+<!-- RELEASES:START -->
+<!-- RELEASES:END -->
+
 ## 🧭 How I build research software
 
 - **No silent assumptions.** Unknown inputs stay unknown and block the steps that need them.
