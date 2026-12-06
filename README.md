@@ -47,7 +47,10 @@
 
 ## 🚀 Latest releases
 
-<!-- RELEASES:START -->
+<!-- RELEASES:START -->- **[PhaseLens 1.0.1](https://github.com/ameenalzubi0-bit/PhaseLens-releases/releases/tag/v1.0.1)** · 30 Nov 2026 
+- **[PhaseLens 1.0.0](https://github.com/ameenalzubi0-bit/PhaseLens-releases/releases/tag/v1.0.0)** · 23 Nov 2026 
+- **[PUMA Analyzer 3.1.5](https://github.com/ameenalzubi0-bit/puma-analyzer-releases/releases/tag/v3.1.5)** · 14 Sep 2026 
+- **[PUMA Analyzer 3.1.4](https://github.com/ameenalzubi0-bit/puma-analyzer-releases/releases/tag/v3.1.4)** · 5 Aug 2026 
 <!-- RELEASES:END -->
 
 ## 🧭 How I build research software
