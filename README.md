@@ -45,7 +45,7 @@
 ## 🚀 Latest releases
 
 <!-- RELEASES:START -->
-- **[PhaseLens 1.5.0](https://github.com/ameenalzubi0-bit/PhaseLens-releases/releases/tag/v1.5.0)** · 24 Dec 2026
+- **[v1.5.0](https://github.com/ameenalzubi0-bit/PhaseLens-releases/releases/tag/v1.5.0)** · 24 Dec 2026
 - **[Reference library COD 2025.02 &lpar;shards&rpar;](https://github.com/ameenalzubi0-bit/PhaseLens-releases/releases/tag/reference-cod-2025.02)** · 21 Dec 2026
 - **[PhaseLens 1.0.1](https://github.com/ameenalzubi0-bit/PhaseLens-releases/releases/tag/v1.0.1)** · 30 Nov 2026
 - **[PhaseLens 1.0.0](https://github.com/ameenalzubi0-bit/PhaseLens-releases/releases/tag/v1.0.0)** · 23 Nov 2026<!-- RELEASES:END -->
